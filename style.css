@@ -1,0 +1,16 @@
+body{
+    font-size: 15pt;
+    background: blue   ;
+    
+    color: black;
+    list-style: 1;
+    
+}
+h2{
+    text-align: center;
+    justify-content: center;
+}
+p{
+    line-height: -1;
+
+}
